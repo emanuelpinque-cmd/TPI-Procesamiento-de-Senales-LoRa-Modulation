@@ -42,3 +42,7 @@ python -m venv .venv
 ## Referencias
 1. L. Vangelista, "Frequency Shift Chirp Modulation: The LoRa Modulation," *IEEE Signal Processing Letters*, vol. 24, no. 12, pp. 1818–1821, 2017.
 2. G. Corral Briones, informe sobre el estimador LMMSE (cátedra).
+
+## License
+
+Released under the [MIT License](LICENSE).
